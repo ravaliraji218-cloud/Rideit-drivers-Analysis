@@ -20,6 +20,8 @@ The aim of this project was to explore how drivers and bookings behave on a ride
 - Country-Level KPIs: Bookings, cancellations, and driver counts across each country.
 
 - Dashboard Interaction <a href="https://github.com/ravaliraji218-cloud/Rideit-drivers-Analysis/blob/main/Drivers%20Analysis.png"> Dashboard</a>
+- <a href="https://github.com/ravaliraji218-cloud/Rideit-drivers-Analysis/blob/main/Drivers%20Analysis%201.png"> Dashboard</a>
+- <a href="https://github.com/ravaliraji218-cloud/Rideit-drivers-Analysis/blob/main/Drivers%20Analysis%202.png"> Dashboard</a>
 
 ## Process
 - Explored and understood the dataset by reviewing driver details, ride bookings, service types, and cancellation information to identify what insights could be extracted.
